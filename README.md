@@ -1,1 +1,11 @@
 # Cplusplus-Program
+## Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+The client, Driver Pass, aims to improve driver training. Their goal is to implement a system that offers online classes as well as on-the-road training for customers who desire this option. The system should also allow access data online from any computer or mobile device to download the reports and information accessible in excel.
+## What did you do particularly well?
+I believe I did well in explaining the non-technical presentation of how the system should work. I also effectively communicated the classes and functions of the driverPass system. I was able to explain how these elements relate to each other and why. Additionally, I demonstrated what a function might look like and how it can be used. Furthermore, I identified any missing classes that were referenced elsewhere.
+## If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+I would improve my diagram and better explain the technical requirements. I had a challenging week and regret letting it affect my motivation to try harder.
+## How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+I reviewed the transcript and identified the requested features. This analysis helped clarify who will be using the system, what functions are necessary, and how the system will operate. It's crucial to consider the users' needs to ensure that the system is effective and meets the satisfaction of both the customers and the owners.
+## How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+Noting all the features outlined in the requirements whether its on paper or in a meeting is useful for researching compatibility and identifying potential issues. I plan to use UML diagrams in my future work to design the system visually, which will help me spot any inconsistencies before getting started. I will also use a gantt chart to ensure I meet the deadline and can have each task scheduled in a timeline to avoid an overwhelming and stressful list. 
